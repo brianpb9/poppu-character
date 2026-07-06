@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Poppu Character — 3 Poses</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #E8F5E9 0%, #FFF8E1 50%, #F3E5F5 100%);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 20px;
+  }
+  h1 {
+    font-size: 2.2rem;
+    color: #5D4037;
+    margin-bottom: 10px;
+    text-align: center;
+  }
+  .subtitle {
+    color: #8D6E63;
+    font-size: 1rem;
+    margin-bottom: 40px;
+    text-align: center;
+  }
+  .card {
+    background: white;
+    border-radius: 24px;
+    padding: 30px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.08);
+    max-width: 600px;
+    width: 100%;
+    margin-bottom: 30px;
+  }
+  .card h2 {
+    font-size: 1.3rem;
+    color: #4CAF50;
+    margin-bottom: 16px;
+    text-align: center;
+  }
+  .card h2 .emoji { font-size: 1.5rem; }
+  .asset-preview {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 256px;
+    background: 
+      repeating-conic-gradient(#f0f0f0 0% 25%, transparent 0% 50%) 50% / 20px 20px;
+    border-radius: 16px;
+    padding: 20px;
+    margin-bottom: 16px;
+  }
+  .asset-preview img {
+    max-width: 250px;
+    max-height: 250px;
+    image-rendering: auto;
+    filter: drop-shadow(0 4px 12px rgba(0,0,0,0.1));
+  }
+  .specs {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    justify-content: center;
+    font-size: 0.85rem;
+    color: #666;
+  }
+  .spec {
+    background: #F5F5F5;
+    padding: 4px 12px;
+    border-radius: 8px;
+  }
+  footer {
+    margin-top: 20px;
+    color: #999;
+    font-size: 0.8rem;
+    text-align: center;
+  }
+</style>
+</head>
+<body>
+
+<h1>🧭 Poppu Character Assets</h1>
+<p class="subtitle">3 poses — RGBA 512×512, hand-drawn illustration style, preschool-friendly</p>
+
+<div class="card">
+  <h2><span class="emoji">😊</span> Idle Pose</h2>
+  <div class="asset-preview">
+    <img src="assets/poppu-idle-rgba.png" alt="Poppu Idle" onerror="this.style.display='none';this.parentElement.textContent='⚠️ Image not found'">
+  </div>
+  <div class="specs">
+    <span class="spec">512×512</span>
+    <span class="spec">RGBA</span>
+    <span class="spec">Cream #F6EAD6</span>
+    <span class="spec">Mint accents</span>
+    <span class="spec">Gold compass</span>
+  </div>
+</div>
+
+<div class="card">
+  <h2><span class="emoji">🦊</span> Jump Pose</h2>
+  <div class="asset-preview">
+    <img src="assets/poppu-jump-rgba.png" alt="Poppu Jump" onerror="this.style.display='none';this.parentElement.textContent='⚠️ Image not found'">
+  </div>
+  <div class="specs">
+    <span class="spec">512×512</span>
+    <span class="spec">RGBA</span>
+    <span class="spec">Mid-air</span>
+    <span class="spec">Motion lines</span>
+    <span class="spec">Mint tail tip ✅</span>
+  </div>
+</div>
+
+<div class="card">
+  <h2><span class="emoji">👋</span> Wave Pose</h2>
+  <div class="asset-preview">
+    <img src="assets/poppu-wave-rgba.png" alt="Poppu Wave" onerror="this.style.display='none';this.parentElement.textContent='⚠️ Image not found'">
+  </div>
+  <div class="specs">
+    <span class="spec">512×512</span>
+    <span class="spec">RGBA</span>
+    <span class="spec">Arm raised</span>
+    <span class="spec">Happy eyes ^_^</span>
+    <span class="spec">Brown outlines</span>
+  </div>
+</div>
+
+<div class="card" style="background:#FFF8E1;">
+  <h2 style="color:#F57C00;">📋 Reference Compliance</h2>
+  <div class="specs" style="font-size:0.9rem; line-height:2;">
+    <span class="spec" style="background:#F6EAD6;">Cream #F6EAD6</span>
+    <span class="spec" style="background:#A9D8C0;">Mint Ears #A9D8C0</span>
+    <span class="spec" style="background:#B7E0C9;">Mint Tail #B7E0C9</span>
+    <span class="spec" style="background:#6F8F4E; color:white;">Green BP #6F8F4E</span>
+    <span class="spec" style="background:#FFC64D;">Gold Star #FFC64D</span>
+    <span class="spec" style="background:#FFC8E8;">Pink Cheeks #FFC8E8</span>
+    <span class="spec" style="background:#FFC6B6;">Brown Outline #FFC6B6</span>
+  </div>
+</div>
+
+<footer>
+  Poppu World © HDRV Studio — Generated via FAL + PIL matting — 2026-07-06
+</footer>
+
+</body>
+</html>
